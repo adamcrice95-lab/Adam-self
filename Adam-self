@@ -1,0 +1,8 @@
+adam-self/
+  profile/      bio, timeline, test results
+  voice/        your writing samples, aphorisms
+  story/        Life Story Interview transcript
+  decisions/    decision log
+  style.md      how the agent should talk
+  tests/        scenarios plus your real answers
+  code/         your scripts as you learn
